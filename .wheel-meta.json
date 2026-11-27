@@ -1,0 +1,22 @@
+{
+  "wheel_id": 993,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationperth-112",
+  "project": "kitchen-renovations-perth-glossary-ccb78338a6ba011e856e6c18a9f4",
+  "parent_t1_ref": "kitchenrenovationperth-158",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationperth.com.au",
+  "primary_kw": "kitchen renovations perth glossary",
+  "intended_url": "https://sitesau.github.io/kitchenrenovationperth-112/",
+  "tier": "T2",
+  "writeback_nonce": "ad401eaaa9a78d14",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/kitchen-renovations-perth-planning-guide-696bfa38a1b1d09c7af68e/",
+      "anchor": "Kitchen Renovations Perth Planning Guide: A Practical Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
